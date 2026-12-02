@@ -18,6 +18,8 @@ Hashing Mainly involves Using Hash Based Data Structures
 - The brute force solution for these problemns is O(n2). Using Hashing it can be improved to O(1).
 
 ![alt text](Hash1.png)
+<img width="1096" height="555" alt="image" src="https://github.com/user-attachments/assets/a9322b3d-caee-4360-b6cc-308bb51cfd6b" />
+
 
 
 ## Problems
